@@ -1,0 +1,155 @@
+/* --- 通用 --- */
+.homepage-container { max-width: 800px; margin: 0 auto; padding: 20px; font-family: sans-serif; }
+.homepage-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 20px; }
+.logout-btn { padding: 8px 15px; border: none; background-color: #dc3545; color: white; border-radius: 4px; cursor: pointer; }
+.error-message { color: #dc3545; background-color: #f8d7da; border: 1px solid #f5c6cb; padding: 10px; border-radius: 4px; text-align: center; }
+
+/* --- 1. (新增) 套题选择界面 --- */
+.practice-selection-view h2 {
+    text-align: center;
+}
+.set-list {
+    list-style: none;
+    padding: 0;
+}
+.set-list-item {
+    margin-bottom: 15px;
+}
+.set-button, .random-practice-btn {
+    display: block;
+    width: 100%;
+    padding: 20px;
+    font-size: 1.2em;
+    text-align: left;
+    border: 1px solid #007bff;
+    background-color: #fff;
+    color: #007bff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.set-button:hover {
+    background-color: #007bff;
+    color: white;
+}
+.random-practice-btn {
+    border-color: #5a6268;
+    color: #5a6268;
+    margin-top: 30px;
+}
+.random-practice-btn:hover {
+    background-color: #5a6268;
+    color: white;
+}
+
+/* --- 2. 练习界面 --- */
+.practice-view-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.practice-view-header h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+.back-to-sets-btn {
+    padding: 8px 15px;
+    font-size: 0.9em;
+    border: none;
+    background-color: #6c757d;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 题目卡片 */
+.question-list { margin-top: 20px; }
+.question-card { background: #f9f9f9; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+.question-text { font-weight: bold; margin-top: 0; font-size: 1.1em; margin-bottom: 15px; white-space: pre-wrap; /* 保留题干换行 */ }
+
+/* 选项列表 (选择题) */
+.options-list { padding-left: 0; }
+.option-item { margin-bottom: 10px; display: flex; align-items: center; padding: 5px; border-radius: 4px; }
+.option-item input[type="radio"] { margin-right: 10px; cursor: pointer; }
+.option-item label { cursor: pointer; flex-grow: 1; }
+
+/* 听力播放器 */
+.audio-player-container { margin-bottom: 15px; }
+.audio-player-container audio { width: 100%; }
+
+/* 作文/翻译/填空 */
+.text-answer-area textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    font-family: sans-serif;
+    resize: vertical;
+    box-sizing: border-box; 
+}
+.text-answer-area input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    font-family: sans-serif;
+    box-sizing: border-box; 
+}
+.text-answer-area textarea:disabled,
+.text-answer-area input:disabled {
+    background-color: #f0f0f0; 
+}
+
+/* --- 3. 结果界面 --- */
+.results-summary {
+    background-color: #e2e3e5;
+    border: 1px solid #d6d8db;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.results-summary h3 { margin: 0; color: #343a40; }
+
+/* 批改反馈 */
+.result-feedback {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+.result-feedback.correct {
+    background-color: #d4edda; /* 绿色 */
+    color: #155724;
+}
+.result-feedback.incorrect {
+    background-color: #f8d7da; /* 红色 */
+    color: #721c24;
+}
+.result-feedback.pending {
+     background-color: #fff3cd; /* 黄色 */
+    color: #856404;
+}
+
+/* 提交按钮 */
+.submit-answers-btn, .new-practice-btn {
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.submit-answers-btn:hover, .new-practice-btn:hover { background-color: #0056b3; }
+
